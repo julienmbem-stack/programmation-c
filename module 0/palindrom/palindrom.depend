@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1774931874 source:c:\mes projetsc\palindrom\main.c
+	<stdio.h>
+	<string.h>
+
